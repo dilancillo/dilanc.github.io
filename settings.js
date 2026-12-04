@@ -45,7 +45,7 @@ window.INVITACION = {
     },
     {
       nombre: 'Carrito de Minecraft',
-      producto: 'Vehículo a control remoto con Steve',
+      producto: 'Vehículo apolo ',
       tipo: 'Producto encontrado en Liverpool',
       url: 'https://www.liverpool.com.mx/tienda/pdp/vehiculo-rc-con-steve/1200287548',
       imagen: 'assets/toys/apolo.jfif',
