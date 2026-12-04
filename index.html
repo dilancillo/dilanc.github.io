@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#5c963e">
+    <meta name="description" content="Invitación de cumpleaños con temática Minecraft y Navidad.">
+    <title>
+      Invitación de cumpleaños Minecraft
+    </title>
+    <link rel="stylesheet" href="assets/css/site.css">
+    <link rel="stylesheet" href="assets/css/toy-images.css">
+    <script src="settings.js" defer>
+    </script>
+    <script src="assets/js/site.js" defer>
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-brand">
+        <span class="pixel-gem">✦</span><span>AVENTURA EN BLOQUES</span>
+      </div>
+      <div class="page-status" aria-live="polite">
+        <span id="page-counter">PÁGINA 1 DE 5</span><span class="progress-track"><i id="page-progress"></i></span>
+      </div>
+    </header>
+    <main class="page-stage">
+      <!-- PÁGINA 1: PORTADA -->
+      <section class="page-panel cover-page current" id="portada" aria-labelledby="cover-title">
+        <div class="invite-layout">
+          <aside class="specifications pixel-box">
+            <h2>
+              ESPECIFICACIONES
+            </h2>
+            <p>
+              📅 <b>Fecha:</b><br><span data-setting="fechaTexto">Viernes 11 de diciembre de 2026</span>
+            </p>
+            <p>
+              🕖 <b>Hora:</b><br><span data-setting="horario">2:00 pm a 7:00 pm</span>
+            </p>
+            <p>
+              📍 <b>Lugar:</b><br><span data-setting="lugar">Durango, Dgo.</span>
+            </p>
+            <p>
+              🎮 <b>Juegos:</b><br><span data-setting="juegos">Habrá juegos para disfrutar.</span>
+            </p>
+            <p>
+              🍔 <b>Comida:</b><br><span data-setting="comida">Habrá comida para niñas, niños y adultos.</span>
+            </p>
+          </aside>
+          <div class="cover-center pixel-box">
+            <p class="cover-kicker">
+              ¡PREPARA TU INVENTARIO!
+            </p>
+            <p>
+              VEN A CELEBRAR MIS <b><span data-setting="edad">8</span> AÑOS</b>
+            </p>
+            <h1 id="cover-title">
+              <span data-setting="cumpleanero">EL CUMPLEAÑERO</span><br>TE INVITA A SU FIESTA
+            </h1>
+            <p>
+              EN UN MUNDO DE MINECRAFT
+            </p>
+            <div class="cover-characters" aria-label="Personajes Minecraft">
+              <img class="float-steve" src="assets/characters/2.png" alt="Steve">
+              <img class="float-pig" src="assets/characters/5.png" alt="Cerdito">
+              <img class="float-creeper" src="assets/characters/4.png" alt="Creeper">
+              <img class="float-bee" src="assets/characters/1.png" alt="Abeja">
+              <img class="float-enderman" src="assets/characters/3.png" alt="Enderman">
+            </div>
+            <div class="countdown-heading">
+              FALTA PARA MI CUMPLEAÑOS
+            </div>
+            <div class="countdown" data-countdown>
+              <div>
+                <b data-time="days">00</b><small>DÍAS</small>
+              </div>
+              <span>:</span>
+              <div>
+                <b data-time="hours">00</b><small>HORAS</small>
+              </div>
+              <span>:</span>
+              <div>
+                <b data-time="minutes">00</b><small>MIN</small>
+              </div>
+              <span>:</span>
+              <div>
+                <b data-time="seconds">00</b><small>SEG</small>
+              </div>
+            </div>
+          </div>
+          <nav class="cover-menu" aria-label="Ir a una página">
+            <h2>
+              ELIGE TU AVENTURA
+            </h2>
+            <button class="page-button button-green" data-go="confirmacion">
+              CONFIRMAR ASISTENCIA <span>➜</span>
+            </button>
+            <button class="page-button button-blue" data-go="fotos">
+              FOTOS DE LA FIESTA <span>➜</span>
+            </button>
+            <button class="page-button button-gold" data-go="regalos">
+              JUGUETES PREFERIDOS <span>➜</span>
+            </button>
+            <button class="page-button button-pink" data-go="final">
+              ¡TE ESPERAMOS! <span>➜</span>
+            </button>
+          </nav>
+        </div>
+      </section>
+      <!-- PÁGINA 2: CONFIRMACIÓN -->
+      <section class="page-panel inner-page" id="confirmacion" aria-labelledby="rsvp-title" hidden>
+        <div class="page-card pixel-box">
+          <p class="page-kicker">
+            📬 MENSAJE PARA EL CUMPLEAÑERO
+          </p>
+          <h1 id="rsvp-title">
+            CONFIRMA TU ASISTENCIA
+          </h1>
+          <p class="page-subtitle">
+            Llena tus datos y escribe tu carta para <span data-setting="cumpleanero">el cumpleañero</span>.
+          </p>
+          <form id="rsvp-form" class="rsvp-form">
+            <label>
+              Tu nombre<input required maxlength="90" name="name" placeholder="Nombre del invitado">
+            </label>
+            <label>
+              ¿Cuántas personas asistirán?
+              <select name="party_size">
+                <option value="1">
+                  1 persona
+                </option>
+                <option value="2">
+                  2 personas
+                </option>
+                <option value="3">
+                  3 personas
+                </option>
+                <option value="4">
+                  4 personas
+                </option>
+                <option value="5">
+                  5 personas
+                </option>
+                <option value="6">
+                  6 personas
+                </option>
+              </select>
+            </label>
+            <fieldset>
+              <legend>
+                ¿Podrás venir?
+              </legend>
+              <label class="radio-option">
+                <input type="radio" name="attendance" value="Sí, ahí nos vemos" checked> ✅ Sí, ahí nos vemos
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="attendance" value="No puedo ir"> ❌ No puedo ir
+              </label>
+            </fieldset>
+            <label>
+              Tu mensaje para <span data-setting="cumpleanero">el cumpleañero</span> <textarea name="message" rows="4" maxlength="500" placeholder="ESCRÍBELE TU CARTA..."></textarea>
+            </label>
+            <button class="page-button button-green submit-button" type="submit">
+              ABRIR WHATSAPP Y CONFIRMAR ✅
+            </button>
+            <p id="rsvp-note" class="small-note">
+              WhatsApp se abrirá con tu mensaje listo. Solo tendrás que pulsar Enviar.
+            </p>
+          </form>
+          <div class="page-controls">
+            <button class="page-button button-gray" data-prev>
+              ⬅ REGRESAR
+            </button>
+            <button class="page-button button-brown" data-home>
+              ⌂ PORTADA
+            </button>
+            <button class="page-button button-blue" data-next>
+              CONTINUAR A LAS FOTOS ➜
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- PÁGINA 3: GALERÍA DE FOTOS -->
+      <section class="page-panel inner-page" id="fotos" aria-labelledby="photos-title" hidden>
+        <div class="page-card pixel-box photo-card">
+          <p class="page-kicker">
+            📸 RECUERDOS DE LA FIESTA
+          </p>
+          <h1 id="photos-title">
+            FOTOS DEL EVENTO
+          </h1>
+          <p class="page-subtitle">
+            Mira estas ideas para decorar y disfrutar una fiesta Minecraft.
+          </p>
+          <div class="photo-actions">
+            <div class="qr-card">
+              <div class="qr-frame" id="qr-frame">
+                <div class="qr-placeholder">
+                  <b>QR</b><small>CONFIGURA LA URL<br>EN SETTINGS.JS</small>
+                </div>
+              </div>
+              <b>ESCANEA EL QR</b>
+              <p id="qr-note">
+                El QR aparecerá cuando la invitación tenga una dirección pública.
+              </p>
+            </div>
+            <div class="upload-card">
+              <div class="camera-icon">
+                📷
+              </div>
+              <h2>
+                ¡Comparte tus fotos!
+              </h2>
+              <p>
+                Selecciona imágenes de tu galería para mostrar tus recuerdos.
+              </p>
+              <input type="file" id="photo-input" accept="image/jpeg,image/png,image/webp" multiple>
+              <label class="page-button button-blue file-button" for="photo-input">
+                ELEGIR FOTOS 📸
+              </label>
+              <span id="file-names" class="file-names">Ninguna foto seleccionada</span>
+              <p class="small-note">
+                Estas imágenes son ideas de inspiración para la fiesta.
+              </p>
+            </div>
+          </div>
+          <div class="gallery-heading">
+            <h2>
+              GALERÍA
+            </h2>
+            <span id="photo-count">7 fotos</span>
+          </div>
+          <div class="photo-grid" id="photo-grid">
+            <figure class="photo-tile"><img src="assets/gallery/descarga%20(3).jfif" alt="Decoración para la fiesta" loading="lazy"></figure>
+            <figure class="photo-tile"><img src="assets/gallery/Best%20Outdoor%20Decor%20Ideas%202025_%20Stylish,%20Rustic,%20and%20Budget-Friendly%20Inspiration%20for%20Backyards%20%26%20Holidays.jfif" alt="Ideas de decoración festiva" loading="lazy"></figure>
+            <figure class="photo-tile"><img src="assets/gallery/Minecraft%20Birthday%20Party%20Setup%20_%20Twins%20Celebration%20Ideas.jfif" alt="Montaje de cumpleaños con temática Minecraft" loading="lazy"></figure>
+            <figure class="photo-tile"><img src="assets/gallery/descarga%20(4).jfif" alt="Inspiración para la fiesta" loading="lazy"></figure>
+            <figure class="photo-tile"><img src="assets/gallery/minecraft%20dogs%20IRL.jfif" alt="Perros con temática Minecraft" loading="lazy"></figure>
+            <figure class="photo-tile"><img src="assets/gallery/I%20tried%20Alton%20Towers'%20new%20Minecraft%20trail%20but___.jfif" alt="Sendero temático de Minecraft" loading="lazy"></figure>
+            <figure class="photo-tile"><img src="assets/gallery/Minecraft%20party%20box%20craft.jfif" alt="Cajas de regalo para una fiesta Minecraft" loading="lazy"></figure>
+          </div>
+          <div class="page-controls">
+            <button class="page-button button-gray" data-prev>
+              ⬅ REGRESAR
+            </button>
+            <button class="page-button button-brown" data-home>
+              ⌂ PORTADA
+            </button>
+            <button class="page-button button-gold" data-next>
+              VER JUGUETES ➜
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- PÁGINA 4: JUGUETES PREFERIDOS -->
+      <section class="page-panel inner-page" id="regalos" aria-labelledby="toys-title" hidden>
+        <div class="page-card pixel-box gift-card">
+          <p class="page-kicker">
+            🎁 IDEAS PARA EL INVENTARIO
+          </p>
+          <h1 id="toys-title">
+            JUGUETES QUE LE GUSTAN A <span data-setting="cumpleanero">EL CUMPLEAÑERO</span>
+          </h1>
+          <div class="aviso-regalo">
+            NO ES OBLIGATORIO TRAER REGALO. ¡ESTAS IDEAS SON SOLO UNA REFERENCIA!
+          </div>
+          <div class="toy-grid" id="toy-grid">
+          </div>
+          <div class="page-controls">
+            <button class="page-button button-gray" data-prev>
+              ⬅ REGRESAR
+            </button>
+            <button class="page-button button-brown" data-home>
+              ⌂ PORTADA
+            </button>
+            <button class="page-button button-pink" data-next>
+              ¡TE ESPERAMOS! ➜
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- PÁGINA 5: CIERRE ANIMADO -->
+      <section class="page-panel final-page" id="final" aria-labelledby="final-title" hidden>
+        <div class="final-snow-shade">
+        </div>
+        <div class="final-content">
+          <p class="final-kicker">
+            ¡LA AVENTURA ESTÁ POR COMENZAR!
+          </p>
+          <h1 id="final-title">
+            ¡TE<br><em>ESPERAMOS!</em>
+          </h1>
+          <p class="final-date">
+            <span data-setting="fechaTexto">Viernes 11 de diciembre de 2026</span> · <span data-setting="horario">2:00 pm a 7:00 pm</span>
+          </p>
+          <div class="final-characters">
+            <img class="final-bee" src="assets/characters/1.png" alt="Abeja">
+            <img class="final-steve" src="assets/characters/2.png" alt="Steve">
+            <img class="final-enderman" src="assets/characters/3.png" alt="Enderman">
+            <img class="final-creeper" src="assets/characters/4.png" alt="Creeper">
+            <img class="final-pig" src="assets/characters/5.png" alt="Cerdito">
+          </div>
+          <div class="final-countdown">
+            <span>FALTA PARA LA FIESTA</span>
+            <div class="countdown" data-countdown>
+              <div>
+                <b data-time="days">00</b><small>DÍAS</small>
+              </div>
+              <span>:</span>
+              <div>
+                <b data-time="hours">00</b><small>HORAS</small>
+              </div>
+              <span>:</span>
+              <div>
+                <b data-time="minutes">00</b><small>MIN</small>
+              </div>
+              <span>:</span>
+              <div>
+                <b data-time="seconds">00</b><small>SEG</small>
+              </div>
+            </div>
+          </div>
+          <div class="final-controls">
+            <button class="page-button button-brown" data-home>
+              ⌂ VOLVER A LA PORTADA
+            </button>
+            <button class="page-button button-green" data-prev>
+              ⬅ REGRESAR A LOS JUGUETES
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <span>⛏️ MUNDO MINECRAFT · FIESTA DE CUMPLEAÑOS ⛏️</span>
+    </footer>
+  </body>
+</html>
+
+
+
