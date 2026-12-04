@@ -1,4 +1,3 @@
-// Ajusta aquí los datos del evento y los enlaces de Liverpool.
 window.INVITACION = {
   cumpleanero: 'el cumpleañero',
   edad: 8,
@@ -9,8 +8,8 @@ window.INVITACION = {
   direccion: 'Solicita la ubicación a la familia',
   juegos: 'Habrá juegos para disfrutar.',
   comida: 'Habrá comida para niñas, niños y adultos.',
-  whatsapp: '', // Deja vacío hasta configurar el WhatsApp de un adulto responsable.
-  urlPublica: 'https://dilancillo.github.io/dilanc.github.io/', // URL pública para el QR de la galería.
+  whatsapp: '526183639306', 
+  urlPublica: 'https://dilancillo.github.io/dilanc.github.io/', 
   regalos: [
     {
       nombre: 'Set LEGO Minecraft',
@@ -57,7 +56,7 @@ window.INVITACION = {
       producto: 'Buscar bloques de construcción Minecraft',
       tipo: 'Ver opciones relacionadas',
       url: 'https://www.liverpool.com.mx/tienda?s=minecraft+bloques+100+piezas',
-      imagen: '', // Ejemplo: assets/toys/bloques.png
+      imagen: '', 
       icono: '▧'
     }
   ]
