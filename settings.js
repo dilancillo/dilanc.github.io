@@ -17,7 +17,7 @@ window.INVITACION = {
       producto: 'Minecraft La aventura de Steve en la Taiga',
       tipo: 'Producto encontrado en Liverpool',
       url: 'https://www.liverpool.com.mx/tienda/pdp/lego-minecraft-minecraft-la-aventura-de-steve-en-la-taiga-21583/1191144755',
-      imagen: 'assets/toys/lego.avif'
+      imagen: 'assets/toys/lego.avif',
       icono: '▦'
     },
     {
@@ -25,7 +25,7 @@ window.INVITACION = {
       producto: 'Espada de Minecraft de peluche, 36 cm',
       tipo: 'Alternativa relacionada',
       url: 'https://www.liverpool.com.mx/tienda/pdp/peluche-de-minecraft-espada-ruz-de-36-cm/1175053162',
-      imagen: 'assets/toys/espada.avif'
+      imagen: 'assets/toys/espada.avif',
       icono: '⚔'
     },
     {
@@ -33,7 +33,7 @@ window.INVITACION = {
       producto: 'Figura articulada Creeper Collectors',
       tipo: 'Producto encontrado en Liverpool',
       url: 'https://www.liverpool.com.mx/tienda/pdp/figura-de-accion-articulada-minecraft-creeper-collectors-mattel/1172698120',
-      imagen: 'assets/toys/creeeper.avif'
+      imagen: 'assets/toys/creeeper.avif',
       icono: '☻'
     },
     {
@@ -41,7 +41,7 @@ window.INVITACION = {
       producto: 'Peluche Minecraft de 12 cm, personaje surtido',
       tipo: 'Alternativa relacionada',
       url: 'https://www.liverpool.com.mx/tienda/pdp/peluche-de-minecraft-de-12-cm/1200799387',
-      imagen: 'assets/toys/steve.avif'
+      imagen: 'assets/toys/steve.avif',
       icono: '♟'
     },
     {
@@ -49,7 +49,7 @@ window.INVITACION = {
       producto: 'Vehículo a control remoto con Steve',
       tipo: 'Producto encontrado en Liverpool',
       url: 'https://www.liverpool.com.mx/tienda/pdp/vehiculo-rc-con-steve/1200287548',
-      imagen: 'assets/toys/apolo.jfif'
+      imagen: 'assets/toys/apolo.jfif',
       icono: '▰'
     },
     {
@@ -62,6 +62,7 @@ window.INVITACION = {
     }
   ]
 };
+
 
 
 
