@@ -1,0 +1,11 @@
+Coloca aquí las fotos de los seis juguetes. Nombres sugeridos:
+
+lego.png
+espada.png
+creeper.png
+steve.png
+carrito.png
+bloques.png
+
+Después escribe la ruta correspondiente en el campo imagen de cada juguete, dentro de settings.js.
+

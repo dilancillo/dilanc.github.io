@@ -1,0 +1,46 @@
+/* Ajustes para las fotos que se agreguen a las tarjetas de regalos */
+.toy-art.has-photo {
+  justify-content: center;
+  gap: 9px;
+  overflow: hidden;
+  padding: 5px;
+}
+
+.toy-art .toy-photo {
+  display: block;
+  max-width: 72%;
+  max-height: 76px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  background: transparent;
+}
+
+.toy-art.has-photo .toy-icon {
+  display: none;
+}
+
+.toy-art.has-photo small {
+  max-width: 90px;
+  font-size: 8px;
+  line-height: 1.25;
+}
+
+/* La imagen se limita al espacio disponible en un celular */
+@media (max-width: 620px) {
+  .toy-art.has-photo {
+    gap: 4px;
+    padding: 3px;
+  }
+
+  .toy-art .toy-photo {
+    max-width: 70%;
+    max-height: 50px;
+  }
+
+  .toy-art.has-photo small {
+    max-width: 52px;
+    font-size: 6px;
+  }
+}
+
